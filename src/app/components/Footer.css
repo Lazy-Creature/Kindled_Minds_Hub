@@ -1,0 +1,56 @@
+.footer {
+  background: #0d2137;
+  padding: 2rem 2.5rem;
+  font-family: 'Nunito', sans-serif;
+}
+
+.footer__inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.footer__brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f5b942;
+}
+
+.footer__brand-tag {
+  font-size: 0.72rem;
+  color: #6b8aaa;
+  letter-spacing: 0.04em;
+}
+
+.footer__right {
+  text-align: right;
+}
+
+.footer__copy {
+  font-size: 0.8rem;
+  color: #6b8aaa;
+  margin: 0;
+}
+
+.footer__mission {
+  font-size: 0.75rem;
+  color: #4a6a88;
+  margin: 0.2rem 0 0;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .footer__inner { flex-direction: column; text-align: center; }
+  .footer__right { text-align: center; }
+}

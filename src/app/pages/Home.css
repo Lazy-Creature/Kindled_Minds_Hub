@@ -1,0 +1,368 @@
+.home {
+  font-family: 'Nunito', sans-serif;
+}
+
+/* ── Hero ─────────────────────────────────────────── */
+.home__hero {
+  background: linear-gradient(135deg, #0d2137 0%, #12355a 60%, #0a4a2e 100%);
+  color: #fff;
+  padding: 5rem 2.5rem 5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.home__hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 80% 20%, rgba(245,185,66,0.12) 0%, transparent 55%),
+                    radial-gradient(circle at 10% 90%, rgba(26,122,58,0.15) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.home__hero::after {
+  content: '';
+  position: absolute;
+  right: -60px;
+  top: -60px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 40px solid rgba(245,185,66,0.08);
+  pointer-events: none;
+}
+
+.home__hero-inner {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home__hero-eyebrow {
+  display: inline-block;
+  background: rgba(245,185,66,0.15);
+  border: 1px solid rgba(245,185,66,0.4);
+  color: #f5b942;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.4rem 1.1rem;
+  border-radius: 100px;
+  margin-bottom: 1.25rem;
+}
+
+.home__hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 1.25rem;
+  color: #fff;
+}
+
+.home__hero-title .gold {
+  color: #f5b942;
+}
+
+.home__hero-title .green {
+  color: #4ecb71;
+}
+
+.home__hero-sub {
+  font-size: 1.05rem;
+  color: #a8c4de;
+  line-height: 1.85;
+  max-width: 580px;
+  margin: 0 auto 2rem;
+}
+
+.home__hero-sub strong {
+  color: #fff;
+}
+
+.home__hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.home__hero-pill {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  color: #dde9f5;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 100px;
+}
+
+.home__hero-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f5b942;
+  color: #0d2137;
+  font-size: 0.92rem;
+  font-weight: 800;
+  padding: 0.65rem 1.4rem;
+  border-radius: 100px;
+  letter-spacing: 0.04em;
+}
+
+/* ── What Students Learn ──────────────────────────── */
+.home__learn {
+  padding: 4.5rem 2.5rem;
+  background: #fafafa;
+}
+
+.home__section-label {
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f5b942;
+  margin: 0 0 0.6rem;
+}
+
+.home__section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+  font-weight: 700;
+  color: #0d2137;
+  text-align: center;
+  margin: 0 0 0.5rem;
+}
+
+.home__section-rule {
+  width: 52px;
+  height: 3px;
+  background: linear-gradient(90deg, #f5b942, #4ecb71);
+  border-radius: 4px;
+  margin: 0 auto 2.5rem;
+}
+
+.home__learn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.home__learn-card {
+  background: #fff;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  padding: 1.6rem 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  box-shadow: 0 2px 8px rgba(13,33,55,0.05);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.home__learn-card:hover {
+  box-shadow: 0 6px 24px rgba(13,33,55,0.1);
+  transform: translateY(-2px);
+}
+
+.home__learn-icon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.home__learn-card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0d2137;
+  margin: 0 0 0.35rem;
+}
+
+.home__learn-card-desc {
+  font-size: 0.82rem;
+  color: #6b7c93;
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* ── Benefits ─────────────────────────────────────── */
+.home__benefits {
+  background: linear-gradient(135deg, #0d2137, #0a3a20);
+  color: #fff;
+  padding: 4.5rem 2.5rem;
+}
+
+.home__benefits .home__section-title {
+  color: #fff;
+}
+
+.home__benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home__benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 0.9rem;
+  color: #b8d4e8;
+  line-height: 1.5;
+}
+
+.home__benefit-check {
+  color: #4ecb71;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Features ─────────────────────────────────────── */
+.home__features {
+  padding: 4.5rem 2.5rem;
+  background: #fff;
+}
+
+.home__features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.home__feature-card {
+  border-radius: 14px;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.home__feature-card--games {
+  background: linear-gradient(135deg, #fff7e0, #fdecc0);
+  border: 1px solid #f5d98a;
+}
+
+.home__feature-card--care {
+  background: linear-gradient(135deg, #e8f8ee, #c8f0d8);
+  border: 1px solid #7ed4a0;
+}
+
+.home__feature-card-emoji {
+  font-size: 2.2rem;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.home__feature-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0d2137;
+  margin: 0 0 0.6rem;
+}
+
+.home__feature-card-text {
+  font-size: 0.88rem;
+  color: #4a5568;
+  margin: 0;
+  line-height: 1.75;
+}
+
+/* ── Instructors ──────────────────────────────────── */
+.home__instructors {
+  padding: 4.5rem 2.5rem;
+  background: #f4f7fb;
+}
+
+.home__instructors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.home__instructor-card {
+  background: #fff;
+  border: 1px solid #e0e8f4;
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(13,33,55,0.06);
+}
+
+.home__instructor-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0d2137, #12355a);
+  color: #f5b942;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.home__instructor-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0d2137;
+  margin: 0 0 0.35rem;
+}
+
+.home__instructor-role {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #f5b942;
+  margin: 0 0 0.6rem;
+}
+
+.home__instructor-qual {
+  font-size: 0.82rem;
+  color: #6b7c93;
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* ── Mission strip ────────────────────────────────── */
+.home__mission {
+  background: #f5b942;
+  padding: 1.5rem 2.5rem;
+  text-align: center;
+}
+
+.home__mission-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0d2137;
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+/* ── Responsive ───────────────────────────────────── */
+@media (max-width: 640px) {
+  .home__hero { padding: 3.5rem 1.25rem 3rem; }
+  .home__learn,
+  .home__benefits,
+  .home__features,
+  .home__instructors { padding: 3rem 1.25rem; }
+  .home__features-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,227 @@
+```css
+.fee {
+  font-family: 'Nunito', sans-serif;
+}
+
+/* ── Header ───────────────────────────────────────── */
+.fee__header {
+  background: linear-gradient(135deg, #0d2137, #163f6a);
+  padding: 4rem 2.5rem 3rem;
+  text-align: center;
+  color: #fff;
+}
+
+.fee__header-eyebrow {
+  display: inline-block;
+  background: rgba(245,185,66,0.15);
+  border: 1px solid rgba(245,185,66,0.4);
+  color: #f5b942;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.35rem 1rem;
+  border-radius: 100px;
+  margin-bottom: 1rem;
+}
+
+.fee__header-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.5rem;
+}
+
+.fee__header-sub {
+  font-size: 0.92rem;
+  color: #9ab3cc;
+  margin: 0;
+}
+
+/* ── Body ─────────────────────────────────────────── */
+.fee__body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2.5rem;
+}
+
+/* ── Division heading ─────────────────────────────── */
+.fee__division-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0d2137;
+  margin: 0 0 1.1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f5b942;
+  display: inline-block;
+}
+
+/* ── Cards ────────────────────────────────────────── */
+.fee__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.fee__card {
+  background: #fff;
+  border: 1px solid #e0e8f4;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(13,33,55,0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.fee__card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f5b942, #4ecb71);
+}
+
+.fee__card-segment {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f5b942;
+  margin: 0 0 0.35rem;
+}
+
+.fee__card-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0d2137;
+  margin: 0 0 0.25rem;
+}
+
+.fee__card-class {
+  font-size: 0.78rem;
+  color: #6b7c93;
+  margin: 0 0 1rem;
+}
+
+.fee__card-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0d2137;
+  line-height: 1;
+}
+
+.fee__card-price span {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #6b7c93;
+}
+
+/* ── Package Prices ─────────────────────────────── */
+.fee__package-prices {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: linear-gradient(135deg, #fffaf0, #f8fafc);
+  border: 1px solid #f5b942;
+  border-radius: 10px;
+}
+
+.fee__package-prices p {
+  margin: 0.45rem 0;
+  font-size: 0.85rem;
+  color: #4b5c73;
+  line-height: 1.5;
+}
+
+.fee__package-prices strong {
+  color: #0d2137;
+  font-weight: 700;
+}
+
+.fee__card-tenure {
+  font-size: 0.78rem;
+  color: #8a9db5;
+  margin: 0.35rem 0 0;
+}
+
+/* ── Note ─────────────────────────────────────────── */
+.fee__note {
+  background: #fef9ee;
+  border-left: 4px solid #f5b942;
+  border-radius: 0 10px 10px 0;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.fee__note-title {
+  font-weight: 700;
+  color: #5a4a2e;
+  font-size: 0.88rem;
+  margin: 0 0 0.4rem;
+}
+
+.fee__note p {
+  font-size: 0.85rem;
+  color: #7a6840;
+  margin: 0;
+  line-height: 1.75;
+}
+
+/* ── Perks ────────────────────────────────────────── */
+.fee__perks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  background: linear-gradient(135deg, #0d2137, #0a3a20);
+  border-radius: 14px;
+  padding: 2rem;
+}
+
+.fee__perk {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: #b8d4e8;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.fee__perk-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.fee__perk-label {
+  font-weight: 700;
+  color: #fff;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+@media (max-width: 640px) {
+  .fee__header {
+    padding: 3rem 1.25rem 2.5rem;
+  }
+
+  .fee__body {
+    padding: 2rem 1.25rem;
+  }
+
+  .fee__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .fee__perks {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+}
+```
+
